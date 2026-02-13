@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine?</title>
+    <!-- Romantic Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Quicksand:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- SEO Best Practices -->
+    <meta name="description" content="A cute Valentine's Day proposal app for Anusha. Will you be my Valentine?">
+    <meta property="og:title" content="Will you be my Valentine?">
+    <meta property="og:description" content="A special question for a special person.">
+    <meta property="og:image"
+        content="https://images.unsplash.com/photo-1591382386627-90082725514f?q=80&w=600&auto=format&fit=crop">
+    <meta property="og:url" content="https://myproposal.app">
+    <meta name="theme-color" content="#FFC0CB">
+</head>
+
+<body>
+    <div id="game-wrapper">
+        <div class="container" id="container">
+            <!-- Default State: Asking -->
+            <div id="proposal-content" class="fade-in">
+                <h1 class="bounce">Will you be my Valentine?</h1>
+                <div class="gif-container">
+                    <img src="https://images.unsplash.com/photo-1559214369-a6b1d7919865?q=80&w=600&auto=format&fit=crop"
+                        alt="Cute bunny asking" class="main-gif">
+                </div>
+                <div class="buttons">
+                    <button id="yes-btn" class="btn yes-btn">Yes</button>
+                    <button id="no-btn" class="btn no-btn">No</button>
+                </div>
+            </div>
+
+            <!-- Success State: Celebratory -->
+            <div id="success-content" class="hidden fade-in">
+                <h1 class="pulse">I love you Anusha! ❤️</h1>
+                <div class="gif-container">
+                    <img src="https://images.unsplash.com/photo-1557431518-26e2500b8680?q=80&w=600&auto=format&fit=crop"
+                        alt="Cute bunny couple celebrating" class="success-gif">
+                </div>
+                <!-- Heart Animation Container -->
+                <div id="hearts-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
